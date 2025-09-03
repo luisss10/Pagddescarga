@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Promociones del Restaurante</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836'); /* Fondo comida */
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 0;
+      color: white;
+      text-align: center;
+    }
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      min-height: 100vh;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffcc00;
+      text-shadow: 2px 2px 4px #000;
+    }
+    p {
+      margin-bottom: 40px;
+      font-size: 1.2rem;
+    }
+    .promo-link {
+      display: inline-block;
+      margin: 15px;
+      padding: 15px 25px;
+      background-color: #ff6600;
+      color: white;
+      text-decoration: none;
+      font-size: 1.2rem;
+      border-radius: 12px;
+      transition: background 0.3s;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    .promo-link:hover {
+      background-color: #cc5200;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>🍷 Bienvenido a Restaurante La Buena Mesa 🍝</h1>
+    <p>Descubre nuestras promociones exclusivas, disponibles solo por tiempo limitado.</p>
+
+    <a class="promo-link" href="pollopromo.pdf" download>📄 Promoción 1 -Miercoles de Pollo</a>
+    <a class="promo-link" href="promohelado.pdf" download>🍔 Promoción 2 - Helado 40%</a>
+    <a class="promo-link" href="octpromo.pdf" download>🍷 Promoción 3 - Octubre Promo</a>
+  </div>
+</body>
+</html>
